@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aakif Muhammad - Resume</title>
+<style>
+    h1{color:blue}
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:20px;
+}
+
+.resume{
+    max-width:1000px;
+    margin:auto;
+    display:flex;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.2);
+}
+
+.sidebar{
+    width:30%;
+    background:#2c3e50;
+    color:white;
+    padding:25px;
+}
+
+.sidebar h1{
+    color:#ff9800;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.sidebar h3{
+    margin-top:20px;
+    margin-bottom:10px;
+    border-bottom:1px solid rgba(255,255,255,0.3);
+    padding-bottom:5px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin-bottom:8px;
+}
+
+.main{
+    width:70%;
+    padding:30px;
+}
+
+.main section{
+    margin-bottom:25px;
+}
+
+.main h2{
+    color:#2c3e50;
+    border-bottom:2px solid #ddd;
+    padding-bottom:5px;
+    margin-bottom:10px;
+}
+
+.job,
+.education-item{
+    margin-bottom:15px;
+}
+
+.job h3,
+.education-item h3{
+    color:#333;
+}
+
+.date{
+    color:#777;
+    font-size:14px;
+    margin:5px 0 10px;
+}
+
+.responsibilities{
+    margin-left:20px;
+}
+
+.responsibilities li{
+    margin-bottom:5px;
+}
+
+p{
+    line-height:1.6;
+    color:#444;
+}
+
+@media(max-width:768px){
+    .resume{
+        flex-direction:column;
+    }
+
+    .sidebar,
+    .main{
+        width:100%;
+    }
+}
+</style>
+    </head>
+<body>
+
+<div class="resume">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div>
+            <h1 align="centre"><b><u>Aakif Muhammad</u></b></h1>
+        <div class="contact">
+            <h3>Contact</h3>
+            <ul>
+                <li>📧 aakifmuhammadn@gmail.com</li>
+                <li>📱 +91 97462 90709</li>
+                <li>📍 Kochi, Kerala</li>
+                
+                <li>💼 linkedin.com/in/yourname</li>
+            </ul>
+        </div>
+
+        <div class="skills">
+            <h3>Skills</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </div>
+
+        <div class="languages">
+            <h3>Languages</h3>
+            <ul>
+                <li>English</li>
+                <li>Malayalam</li>
+                <li>Hindi</li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <section>
+            <h2>Profile</h2>
+            <p>
+                Motivated software developer with experience building
+                responsive web applications and solving real-world
+                problems through clean, maintainable code.
+            </p>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+
+            <div class="job">
+                <h3>Frontend Developer</h3>
+                <div class="date">ABC Technologies | 2023 - Present</div>
+
+                <ul class="responsibilities">
+                    <li>Developed responsive web applications using React.</li>
+                    <li>Improved website performance by 30%.</li>
+                    <li>Collaborated with UI/UX designers and backend teams.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3>Web Developer Intern</h3>
+                <div class="date">XYZ Solutions | 2022 - 2023</div>
+
+                <ul class="responsibilities">
+                    <li>Built reusable UI components.</li>
+                    <li>Maintained company websites.</li>
+                    <li>Fixed bugs and optimized layouts.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Education</h2>
+
+            <div class="education-item">
+                <h3>B.Tech in Electronics And Instumentation </h3>
+                <div class="date">University Name | 2019 - 2023</div>
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+
+            <div class="job">
+                <h3>Portfolio Website</h3>
+                <p>
+                    Designed and developed a personal portfolio using
+                    HTML, CSS, and JavaScript.
+                </p>
+            </div>
+
+            <div class="job">
+                <h3>Task Management App</h3>
+                <p>
+                    Created a task-tracking application with CRUD
+                    functionality using React and Node.js.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
